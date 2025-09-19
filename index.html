@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الممرضة حنين محمد معروف</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav1">
+          <h2 class="title-nav"> <span>حنين </span>محمد</h2>
+        </div>
+
+        <!-- زر القائمة للجوال -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <!-- قائمة الروابط -->
+        <ul id="nav-links">
+          <li><a href="#hero">الرئيسية</a></li>
+          <li><a href="#about">من انا</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#footer">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" id="hero">
+      <div class="hero-con">
+        <div class="hero-img">
+          <img src="assets/heroimg.png" alt="" />
+        </div>
+        <div class="hero-texts">
+          <p dir="rtl">اقوي خدمة تمريض للمنازل بسعر مناسب!!!!!!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-cntent">
+        <p class="title">من انا؟!!!</p>
+        <div class="about-con">
+          <div class="about-con">
+            <img src="assets/haneen.png" alt="" />
+          </div>
+          <div class="about-texts">
+            <p class="p-about">
+              انا حنين محمد معروف الشيخ فتاه طموحة خريجه معهد تمريض تسعى لتطور
+              المستوى الصحى وارتقاء مستوى صحة المواطن فى مطروح نقدم الخدمة بأعلى
+              مستوى مع فريق خدمة كامل من تمريض فى أعلى مستوى نقدم جميع الخدمات
+              التمريضية من الأطفال لكبار السن فى المنزل
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="content">
+        <div class="title">
+          <p>الخدمات</p>
+        </div>
+        <div class="cards-con">
+          <div class="card">
+            <div class="imge">
+              <img src="assets/canulla.jpg" alt="" />
+            </div>
+            <div class="text">
+              <p>تركيب كانيولا (كبار / أطفال )</p>
+
+              <h6>ج35</h6>
+            </div>
+          </div>
+          <div class="card">
+            <div class="imge">
+              <img src="assets/soulotion.jpg" alt="" />
+            </div>
+            <div class="text">
+              <p>تركيب محلول ( كبار / أطفال )</p>
+              <h6>ج35</h6>
+            </div>
+          </div>
+          <div class="card">
+            <div class="imge">
+              <img src="assets/astraa.jpg" alt="" />
+            </div>
+            <div class="text">
+              <p>تركيب قسطرة بوليه</p>
+              <h6>ج35</h6>
+            </div>
+          </div>
+          <div class="card">
+            <div class="imge">
+              <img src="assets/wound.jpg" alt="" />
+            </div>
+            <div class="text">
+              <p>غيار على كل الجروح والغرز وقرح الفراش</p>
+              <h6>ج35</h6>
+            </div>
+          </div>
+          <div class="card">
+            <div class="imge">
+              <img src="assets/sringa.jpg" alt="" />
+            </div>
+            <div class="text">
+              <p>متابعه سكر / ضغط دم / أكسجين بالدم</p>
+              <h6>ج35</h6>
+            </div>
+          </div>
+          <div class="card">
+            <div class="imge">
+              <img src="assets/bloodper.jpg" alt="" />
+            </div>
+            <div class="text">
+              <p>سحب جميع التحاليل ( وريد / شريان)</p>
+              <h6>ج35</h6>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="imge">
+              <img src="assets/care.jpg" alt="" />
+            </div>
+            <div class="text">
+              <p>عمل كير كامل لكبار السن</p>
+              <h6>ج35</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="order">
+        <a href="form.html" target="_blank" dir="rtl"
+          >احجز الأن<i class="fa-solid fa-money-check"></i>!!!</a
+        >
+      </div>
+    </section>
+
+
+    <section class="footer" id="footer">
+        <a href="tel:+201090068469" dir="ltr">اتصل بي📞</a>
+    </section>
+    <script>
+      function toggleMenu() {
+        const navLinks = document.getElementById("nav-links");
+        navLinks.classList.toggle("show");
+      }
+    </script>
+
+
+
+  </body>
+</html>
